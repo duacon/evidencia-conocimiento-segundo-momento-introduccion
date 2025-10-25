@@ -174,3 +174,27 @@ CSS:
 - Es difícil mantener el código porque tres sistemas diferentes pueden confundir a quien trabaje después
 
 ---
+
+### Pregunta 6: Comparación y Veredicto Final
+
+* **6.1.** Crea una comparativa simple que resuma las diferencias clave entre Bootstrap, Tailwind CSS y una metodología como BEM para CSS puro. Considera al menos los siguientes criterios: **Curva de Aprendizaje**, **Nivel de Personalización**, **"Limpieza" del HTML** y **Velocidad de prototipado**.
+* **6.2.** ¿En qué tipo de proyecto recomendarías usar **Bootstrap**? ¿En cuál **Tailwind CSS**? ¿Y en cuál optarías por **CSS Puro + BEM**? Justifica tu respuesta basándote en las fortalezas y debilidades de cada enfoque.
+
+**[ESPACIO PARA TU RESPUESTA 6]**
+
+**6.1.** Comparativa entre Bootstrap, Tailwind CSS y CSS Puro + BEM:
+
+| Criterio | Bootstrap | Tailwind CSS | CSS Puro + BEM |
+|----------|-----------|--------------|----------------|
+| **Curva de Aprendizaje** | Fácil - Solo necesitas conocer las clases de componentes | Media - Requiere aprender muchas clases de utilidad | Difícil - Necesitas dominar CSS completo |
+| **Nivel de Personalización** | Bajo - Limitado a los componentes predefinidos | Alto - Construyes lo que quieras con las utilidades | Total - Control absoluto sobre cada detalle |
+| **Limpieza del HTML** | Limpio - Pocas clases por elemento | Desordenado - Muchas clases por elemento | Muy limpio - Una o dos clases por elemento |
+| **Velocidad de prototipado** | Muy rápida - Componentes listos para usar | Rápida - Una vez que conoces las clases | Lenta - Escribes todo desde cero |
+
+**6.2.** Recomendaciones según tipo de proyecto:
+
+**Bootstrap:** Lo usaría en proyectos que necesitan hacerse rápido y donde el diseño no tiene que ser muy único, como un panel administrativo, un sitio web corporativo simple o un prototipo. Bootstrap es perfecto cuando necesitas algo funcional y presentable sin invertir mucho tiempo en diseño.
+
+**Tailwind CSS:** Lo recomendaría para proyectos donde el diseño personalizado es importante y tienes tiempo para trabajar en los detalles, como una landing page comercial, una aplicación web moderna o un portafolio creativo. Tailwind te da libertad creativa sin empezar desde cero.
+
+**CSS Puro + BEM:** Lo elegiría para proyectos grandes y complejos donde el rendimiento es crítico o necesitas control total, como una aplicación empresarial, un sistema que debe ser muy ligero, o cuando trabajas en un equipo grande que necesita código muy organizado y mantenible a largo plazo.
