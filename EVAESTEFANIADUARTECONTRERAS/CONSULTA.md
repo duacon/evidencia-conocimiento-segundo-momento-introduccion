@@ -148,3 +148,29 @@ CSS:
 ```
 
 ---
+
+### Pregunta 5: Frameworks y CSS Puro - Conflictos y Convivencia
+
+* **5.1.** ¿Es posible usar hojas de estilos personalizadas (CSS puro) junto a un framework? Explica las implicaciones y el orden en que deberían cargarse los archivos CSS en el HTML.
+* **5.2.** Investiga sobre la **especificidad de CSS**. ¿Qué es y cómo puede generar conflictos al intentar sobreescribir un estilo de un framework? ¿Qué regla de estilo es más específica: la de una clase del framework (ej. `.btn-primary`) o una regla que tú escribas en tu CSS (ej. `#mi-boton-especial`)?
+* **5.3.** ¿Es técnicamente posible y/o recomendable usar Bootstrap, Tailwind CSS y una hoja de estilos propia en un mismo proyecto? Argumenta sobre los posibles conflictos (ej. reseteo de estilos, colisión de nombres de clases) y problemas de rendimiento que esto podría causar.
+
+**[ESPACIO PARA TU RESPUESTA 5]**
+
+**5.1.** Sí es posible usar CSS puro junto a un framework. Lo importante es el orden: primero se carga el framework y después tu hoja de estilos personalizada. Así tu CSS puede sobrescribir los estilos del framework si es necesario. Por ejemplo:
+
+```html
+<link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" href="mi-estilo.css">
+```
+
+**5.2.** La especificidad de CSS es como un sistema de puntos que decide qué estilo se aplica cuando hay conflicto. Los IDs tienen más peso que las clases, y las clases tienen más peso que las etiquetas simples. Por ejemplo, `#mi-boton-especial` (un ID) es más específico que `.btn-primary` (una clase), entonces el ID gana y su estilo se aplica primero. Esto puede causar conflictos porque si usas un ID en tu CSS, será difícil que el framework lo sobrescriba.
+
+**5.3.** Técnicamente es posible usar Bootstrap, Tailwind y CSS propio juntos, pero NO es recomendable. Los problemas son:
+
+- Ambos frameworks pueden resetear estilos de forma diferente, creando inconsistencias
+- Bootstrap y Tailwind podrían tener clases con el mismo nombre que hagan cosas diferentes
+- La página se vuelve muy pesada porque estás cargando dos frameworks completos cuando solo necesitas uno
+- Es difícil mantener el código porque tres sistemas diferentes pueden confundir a quien trabaje después
+
+---
