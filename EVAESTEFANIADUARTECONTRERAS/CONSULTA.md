@@ -51,3 +51,38 @@
 **Desventajas:**
 - Muchas páginas web se ven similares porque usan los mismos componentes de Bootstrap
 - Los archivos pueden ser pesados porque incluyen muchos estilos que quizás no necesitas usar
+
+---
+
+### Pregunta 3: Tailwind CSS - El Enfoque "Utility-First"
+
+* **3.1.** Describe la filosofía **"Utility-First"** (clases de utilidad) de **Tailwind CSS** y en qué se diferencia fundamentalmente del enfoque de Bootstrap.
+* **3.2.** Investiga en la documentación de Tailwind y crea una lista con **10 clases** de utilidad. Incluye el nombre de la clase y el estilo CSS que aplica. (Ej: `.text-center` - Aplica `text-align: center;`). Procura que la lista incluya clases para manejo de colores, espaciado, tipografía y flexbox.
+* **3.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Tailwind CSS en un proyecto.
+
+**[ESPACIO PARA TU RESPUESTA 3]**
+
+**3.1.** Tailwind CSS usa un enfoque "Utility-First" que significa que trabaja con clases pequeñas y específicas, cada una hace una sola cosa. En lugar de tener un componente completo como Bootstrap, tú combinas varias clases pequeñas para crear tu propio diseño. La diferencia principal con Bootstrap es que Bootstrap te da componentes completos ya armados, mientras que Tailwind te da las piezas pequeñas para que tú armes lo que quieras.
+
+**3.2.** 10 clases de utilidad de Tailwind:
+
+1. `.text-center` - Aplica `text-align: center;`
+2. `.bg-blue-500` - Aplica `background-color: #3b82f6;` (azul medio)
+3. `.text-white` - Aplica `color: #ffffff;`
+4. `.p-4` - Aplica `padding: 1rem;` (espaciado interno en todos los lados)
+5. `.mt-8` - Aplica `margin-top: 2rem;` (margen superior)
+6. `.flex` - Aplica `display: flex;`
+7. `.justify-between` - Aplica `justify-content: space-between;`
+8. `.text-xl` - Aplica `font-size: 1.25rem;` (texto extra grande)
+9. `.rounded-lg` - Aplica `border-radius: 0.5rem;` (bordes redondeados grandes)
+10. `.shadow-md` - Aplica una sombra mediana al elemento
+
+**3.3.** Ventajas y desventajas de Tailwind CSS:
+
+**Ventajas:**
+- Tienes control total sobre el diseño y puedes crear algo único sin limitarte a componentes predefinidos
+- El archivo final es más ligero porque solo incluye las clases que realmente usaste en tu proyecto
+
+**Desventajas:**
+- El HTML se llena de muchas clases y puede verse desordenado o difícil de leer
+- Al principio toma más tiempo porque necesitas aprender y escribir más clases para lograr lo que Bootstrap hace con una sola
