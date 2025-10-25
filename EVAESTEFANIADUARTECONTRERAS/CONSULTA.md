@@ -86,3 +86,65 @@
 **Desventajas:**
 - El HTML se llena de muchas clases y puede verse desordenado o difícil de leer
 - Al principio toma más tiempo porque necesitas aprender y escribir más clases para lograr lo que Bootstrap hace con una sola
+
+---
+
+### Pregunta 4: BEM - Organizando CSS Puro
+
+* **4.1.** ¿Qué es la metodología **BEM** (Block, Element, Modifier)? Explica con tus propias palabras qué representa cada una de sus partes (Bloque, Elemento y Modificador).
+* **4.2.** ¿Qué problema clave viene a solucionar BEM en el desarrollo con CSS puro? ¿Cómo ayuda a prevenir colisiones de estilos y a hacer el código más mantenible?
+* **4.3.** Muestra un ejemplo de código HTML y CSS para un componente de "tarjeta de producto" (`product-card`) utilizando la sintaxis BEM. El bloque debe tener elementos como un título, una imagen y un botón, y el botón debe tener un modificador para un estado primario (ej. `product-card__button--primary`).
+
+**[ESPACIO PARA TU RESPUESTA 4]**
+
+**4.1.** BEM es una forma de nombrar las clases en CSS para mantener todo organizado. Cada parte tiene un significado:
+
+- **Bloque:** Es el componente principal, la pieza independiente. Por ejemplo, un menú, una tarjeta o un botón.
+- **Elemento:** Es una parte que vive dentro del bloque y depende de él. Por ejemplo, el título dentro de una tarjeta o un ícono dentro de un botón.
+- **Modificador:** Es una variación del bloque o elemento que cambia su apariencia o comportamiento. Por ejemplo, un botón grande, un botón deshabilitado o una tarjeta destacada.
+
+**4.2.** BEM soluciona el problema de que los estilos se mezclen o sobrescriban entre sí sin querer. Al usar nombres específicos y claros, cada componente tiene sus propias clases únicas, entonces no hay confusión sobre qué estilo se aplica a qué elemento. Esto hace que el código sea más fácil de entender y modificar porque sabes exactamente dónde está cada cosa.
+
+**4.3.** Ejemplo de tarjeta de producto con BEM:
+
+HTML:
+```html
+<div class="product-card">
+  <img src="producto.jpg" alt="Producto" class="product-card__image">
+  <h3 class="product-card__title">Nombre del Producto</h3>
+  <button class="product-card__button product-card__button--primary">Comprar</button>
+</div>
+```
+
+CSS:
+```css
+.product-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.product-card__image {
+  width: 100%;
+  height: auto;
+}
+
+.product-card__title {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.product-card__button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-card__button--primary {
+  background-color: #007bff;
+  color: white;
+}
+```
+
+---
